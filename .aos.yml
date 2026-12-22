@@ -1,0 +1,9 @@
+reviews:
+  profile: assertive
+  sequence_diagrams: true
+  path_filters:
+    - "!**/*.lock"
+    - "!**/generated_*.py"
+  path_instructions:
+    - path: "pipeline_helpers/**"
+      instructions: "Check authentication comparisons, external input handling, file paths, and error propagation carefully."
